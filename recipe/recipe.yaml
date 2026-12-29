@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.5.6"
+  version: "3.6.0"
 
 package:
   name: huey
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/h/huey/huey-${{ version }}.tar.gz
-  sha256: f75de387a7d05636087b5e671a7a0e6ef325e42b295afa494c3ae1b9a0bd90ec
+  sha256: 31b73f4df43d647cced5a6e566240b01e9d76361064f51523730af92a4c4a171
 
 build:
   number: 0
